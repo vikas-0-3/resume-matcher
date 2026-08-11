@@ -9,8 +9,11 @@ env/
 .env
 
 # Resume data - contains personal information
-Assets/
+
 resumes.json
+Assets/*.pdf
+Assets/*.docx
+Assets/*.doc
 
 # Generated reports
 report.html

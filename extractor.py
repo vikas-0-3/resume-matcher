@@ -159,7 +159,7 @@ def extract_phone(text):
 
 def extract_name(text):
 
-    text_to_process = text[:3000]
+    text_to_process = text[:1000]
 
     doc = nlp(text_to_process)
 
